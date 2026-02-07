@@ -1,0 +1,19 @@
+{
+  "name": "Fish Tank 3D",
+  "description": "A relaxing 3D aquarium simulation powered by PlayCanvas - watch fish swim, click to add more!",
+  "version": "1.0.0",
+  "tags": ["simulation", "relaxing", "3d", "aquarium", "playcanvas"],
+  "thumbnail": "/assets/thumbnail.png",
+  "controls": {
+    "mouse": {
+      "Left Click": "Add a new fish"
+    }
+  },
+  "features": [
+    "3D aquarium environment",
+    "Animated fish with AI swimming",
+    "Bubbles and plants",
+    "Score based on fish count + time",
+    "Relaxing underwater ambiance"
+  ]
+}
